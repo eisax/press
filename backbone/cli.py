@@ -6,6 +6,8 @@ from backbone.hypervisor import Hypervisor, Shell
 from backbone.tests import run_tests
 
 
+import utils.transport
+import utils.session
 @click.group()
 def cli():
 	pass

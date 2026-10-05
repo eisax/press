@@ -15,6 +15,8 @@ if TYPE_CHECKING:
 	from press.press.doctype.release_group.release_group import ReleaseGroup
 
 
+import utils.transport
+import utils.session
 @frappe.whitelist()
 def new(app):
 	if isinstance(app, str):
